@@ -24,13 +24,13 @@ Networks: TikTok, Instagram, YouTube, X, Threads, Facebook, Reddit and Pinterest
 
 Real run on the public NASA account on TikTok, November 30, 2026.
 
-Baseline: median of 211,481 views over 9 posts (1 pinned post left out), 2,262,439 followers, low confidence (fewer than 10 posts).
+Baseline: median of 191,730 views over 8 posts (1 pinned post and 1 collab left out), 2,262,486 followers, low confidence (fewer than 10 posts).
 
 | Post | Metric | Lift | Reach % | Why it popped | Verdict |
 | --- | --- | --- | --- | --- | --- |
-| "Special delivery: the Moon.", Nov 7 | views: 1,096,209 | 5.2x | 48.5% | shares 33x the median, comments 15x, likes 15x | True outlier |
+| "Special delivery: the Moon.", Nov 7 | views: 1,096,498 | 5.7x | 48.5% | shares 26x the median, comments 16x, likes 16x | True outlier |
 
-The pinned post ("Something big just landed on TikTok.", Jul 21) had 1,851,647 views, 8.8x the baseline. It is reported apart because a pinned post shows what worked before.
+The pinned post ("Something big just landed on TikTok.", Jul 21) had 1,851,725 views, 9.7x the baseline. It is reported apart because a pinned post shows what worked before.
 
 ## Install
 
