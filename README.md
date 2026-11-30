@@ -86,6 +86,7 @@ This skill finds what worked. To learn why the audience loved it, run the commen
 ## Links
 
 - MCP server: https://github.com/sociallensapi/sociallens-mcp
+Full guide: https://sociallens.dev/blog/find-viral-posts-any-creator-outlier-posts
 - Setup guide for the MCP server: https://sociallens.dev/blog/social-media-mcp-server-ai-agent-data
 - More guides: https://sociallens.dev/blog
 
